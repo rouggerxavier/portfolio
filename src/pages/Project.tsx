@@ -41,7 +41,7 @@ function ProjectView({ p }: { p: ProjectData }) {
   )
 
   return (
-    <div ref={root} className="site" style={{ '--tone': p.tone, '--x': `${p.crop[0] * 100}%`, ...(p.tint && { '--photo-veil': `color-mix(in srgb, ${p.tone} 55%, transparent)` }) } as CSSProperties}>
+    <div ref={root} className="site" style={{ '--tone': p.tone, '--x': `${p.crop[0] * 100}%`, ...(p.tint && { '--photo-veil': `color-mix(in srgb, ${p.tone} 72%, transparent)` }) } as CSSProperties}>
       <nav className="case-nav" aria-label="Principal">
         <Link to="/#index">
           <TbArrowLeft aria-hidden /> Projetos
