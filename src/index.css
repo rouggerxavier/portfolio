@@ -1,12 +1,21 @@
 @import 'tailwindcss';
 
 @theme {
-  --color-paper: #ffffff;
-  --color-ink: #0e1014;
-  --color-ink-soft: #4b4f58;
-  /* azul de link: rx:// é um endereço. Trocar a marca inteira é trocar esta linha. */
-  --color-rx: #1f3bff;
-  --color-line: #0e101433;
+  /* grafite e cobre. Trocar a cor do site inteiro é trocar este bloco. */
+  --color-paper: #e6e7e8;
+  --color-poster: #d5d7d9; /* o "://" gigante atrás dos títulos */
+  --color-ink: #1a1c1f;
+  --color-ink-soft: #4d5157;
+  --color-line: #1a1c1f59;
+  --color-band: #30363c; /* grafite: faixa dos trabalhos e abertura */
+  --color-on-band: #eff0f1;
+  --color-close: #5c2f1f; /* cobre escuro: contato */
+  --color-on-close: #f3ebe6;
+  --color-poster-close: #714332;
+  --color-mark: #8c4427; /* "://" da marca, links e foco */
+  --color-mark-dark: #e3b294; /* "://" sobre grafite e cobre */
+  --color-button: #8c4427;
+  --color-on-button: #ffffff;
 
   --font-body: 'Inter Tight', system-ui, sans-serif;
 }
@@ -15,7 +24,7 @@
   html {
     -webkit-text-size-adjust: 100%;
     scrollbar-width: thin;
-    scrollbar-color: var(--color-rx) var(--color-paper);
+    scrollbar-color: var(--color-band) var(--color-paper);
   }
   body {
     margin: 0;
@@ -33,8 +42,8 @@
     }
   }
   ::selection {
-    background: var(--color-rx);
-    color: #fff;
+    background: var(--color-band);
+    color: var(--color-on-band);
   }
 }
 

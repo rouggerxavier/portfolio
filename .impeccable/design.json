@@ -1,11 +1,20 @@
 {
   "name": "Rougger Xavier — Índice aberto",
   "colors": {
-    "rx": "#1f3bff",
-    "ink": "#0e1014",
-    "ink-soft": "#4b4f58",
-    "paper": "#ffffff",
-    "line": "#0e101433"
+    "paper": "#e6e7e8",
+    "poster": "#d5d7d9",
+    "ink": "#1a1c1f",
+    "ink-soft": "#4d5157",
+    "line": "#1a1c1f59",
+    "band": "#30363c",
+    "on-band": "#eff0f1",
+    "close": "#5c2f1f",
+    "on-close": "#f3ebe6",
+    "poster-close": "#714332",
+    "mark": "#8c4427",
+    "mark-dark": "#e3b294",
+    "button": "#8c4427",
+    "on-button": "#ffffff"
   },
   "fonts": {
     "all": "Inter Tight"
